@@ -1,0 +1,1 @@
+Scriptin config.lua dosyasında Config.Peds{ in altındaki yeri değiştirip kendi istediğiniz yere pedi ekliyebilirsiniz. Eğer farklı yerelerede eklemek isterseniz o satırı kopyalıyıp altına koyup kordinat ve ped adını değiştirirseniz yeni bir ped daha ekliyebilirsiniz.

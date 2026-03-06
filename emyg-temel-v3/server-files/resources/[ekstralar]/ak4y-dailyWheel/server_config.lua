@@ -1,0 +1,2 @@
+
+steamApiKey = "CHANGE_THIS_FOR_PROFILE_PHOTOS"

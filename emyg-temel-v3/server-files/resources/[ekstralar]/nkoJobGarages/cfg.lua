@@ -1,0 +1,186 @@
+Config = {}
+Config.Fuel = 'LegacyFuel'
+Config.SaveSQL = true
+Config.Payment = true
+Config.CustomLivery = true
+Config.ShowBadgeTime = 2000
+Config.KeyEvent = 'vehiclekeys:client:SetOwner'
+
+Config.Vehicles = {
+    ['mrpd'] = {
+        {
+            model = 'npolstang',
+            label = 'Dodge Challenger GT',
+            livery = 2,
+            price = 100,
+        },
+        {
+            model = 'npolchar',
+            label = 'Dodge Charger',
+            livery = 2,
+            price = 100,
+        }, {
+            model = 'npolexp',
+            label = 'Ford Explorer',
+            livery = 0,
+            price = 100,
+        },  {
+            model = 'r1200rtp',
+            label = 'BMW R1200',
+            livery = 0,
+            price = 100,
+        },
+        {
+            model = 'bcat',
+            label = 'BCAT',
+            livery = 0,
+            price = 100,
+        },
+    },
+    ['paleto'] = {
+        {
+            model = 'npolstang',
+            label = 'Dodge Challenger GT',
+            livery = 2,
+            price = 100,
+        },
+        {
+            model = 'npolchar',
+            label = 'Dodge Charger',
+            livery = 2,
+            price = 100,
+        }, {
+            model = 'npolexp',
+            label = 'Ford Taurus',
+            livery = 0,
+            price = 100,
+        },  {
+            model = 'r1200rtp',
+            label = 'BMW R1200',
+            livery = 0,
+            price = 100,
+        },
+        {
+            model = 'bcat',
+            label = 'BCAT',
+            livery = 0,
+            price = 100,
+        },
+    },
+    ['davis'] = {
+        {
+            model = 'npolstang',
+            label = 'Dodge Challenger GT',
+            livery = 2,
+            price = 100,
+        },
+        {
+            model = 'npolchar',
+            label = 'Dodge Charger',
+            livery = 2,
+            price = 100,
+        }, {
+            model = 'npolexp',
+            label = 'Ford Taurus',
+            livery = 0,
+            price = 100,
+        },  {
+            model = 'r1200rtp',
+            label = 'BMW R1200',
+            livery = 0,
+            price = 100,
+        },
+        {
+            model = 'bcat',
+            label = 'BCAT',
+            livery = 0,
+            price = 100,
+        },
+    },
+    ['pillbox'] = {
+        { 
+            model = 'dodgeEMS',
+            label = 'Dodge Charger',
+            livery = 0,
+            price = 100,
+        },
+    },
+}
+
+Config.Locations = {
+    ['mrpd'] = {
+        label = 'Mission Row',
+        jobname = 'police',
+        pedlocation = {
+            x = 459.82,
+            y = -986.64,
+            z = 25.7,
+            w = 92.93
+        },
+        spawnlocation = vector4(458.95, -993.99, 25.7, 0.77),
+        pedhash = 's_m_y_hwaycop_01',
+        officer = 'Officer Jonah',
+        targetLabel = Lang:t('cfg.targetLabel'),
+        targetIcon = 'fas fa-comments',
+    },
+    ['davis'] = {
+        label = 'Davis',
+        jobname = 'police',
+        pedlocation = { -- vector4(378.25, -1621.45, 29.29, 230.98)
+            x = 1873.83,
+            y = 3696.23,
+            z = 33.54,
+            w = 298.9
+        },
+        spawnlocation = vector4(1881.39, 3700.99, 33.54, 208.38),
+        pedhash = 's_m_y_hwaycop_01',
+        officer = 'Officer Glen',
+        targetLabel = Lang:t('cfg.targetLabel'),
+        targetIcon = 'fas fa-comments',
+    },
+    ['paleto'] = {
+        label = 'Paleto Bay',
+        jobname = 'police',
+        pedlocation = { -- -458.48, 6033.78, 31.34, 44.67
+            x = -458.48,
+            y = 6033.78,
+            z = 31.34,
+            w = 44.67
+        },
+        spawnlocation = vector4(-461.95, 6037.85, 31.34, 136.85),
+        pedhash = 's_m_y_hwaycop_01',
+        officer = 'Officer Neck',
+        targetLabel = Lang:t('cfg.targetLabel'),
+        targetIcon = 'fas fa-comments',
+    },
+    ['ranger'] = {
+        label = 'Park Rangers',
+        jobname = 'police',
+        pedlocation = { -- 382.3, 781.05, 185.59, 205.7
+            x = 382.3,
+            y = 781.05,
+            z = 185.59,
+            w = 205.7
+        },
+        spawnlocation = vector4(387.26, 779.65, 185.97, 106.55),
+        pedhash = 's_m_y_hwaycop_01',
+        officer = 'Officer Neck',
+        targetLabel = Lang:t('cfg.targetLabel'),
+        targetIcon = 'fas fa-comments',
+    },
+    ['pillbox'] = {
+        label = 'Pillbox',
+        jobname = 'ambulance',
+        pedlocation = { -- 319.25, -582.44, 28.8, 285.36
+            x = 319.25,
+            y = -582.44,
+            z = 28.8,
+            w = 285.36
+        },
+        spawnlocation = vector4(316.35, -578.17, 28.03, 248.39),
+        pedhash = 's_m_m_doctor_01',
+        officer = 'Paramedic Neck',
+        targetLabel = Lang:t('cfg.targetLabel'),
+        targetIcon = 'fas fa-comments',
+    }
+}

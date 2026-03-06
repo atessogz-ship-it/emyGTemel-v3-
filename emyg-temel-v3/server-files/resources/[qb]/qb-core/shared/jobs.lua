@@ -1,0 +1,400 @@
+QBShared = QBShared or {}
+QBShared.ForceJobDefaultDutyAtLogin = true -- true: Force duty state to jobdefaultDuty | false: set duty state from database last saved
+QBShared.Jobs = {
+	unemployed = { label = 'Civilian', defaultDuty = true, offDutyPay = false, grades = { ['0'] = { name = 'Freelancer', payment = 10 } } },
+	bus = { label = 'Bus', defaultDuty = true, offDutyPay = false, grades = { ['0'] = { name = 'Driver', payment = 50 } } },
+	judge = { label = 'Honorary', defaultDuty = true, offDutyPay = false, grades = { ['0'] = { name = 'Judge', payment = 100 } } },
+	lawyer = { label = 'Law Firm', defaultDuty = true, offDutyPay = false, grades = { ['0'] = { name = 'Associate', payment = 50 } } },
+	reporter = { label = 'Reporter', defaultDuty = true, offDutyPay = false, grades = { ['0'] = { name = 'Journalist', payment = 50 } } },
+	trucker = { label = 'Trucker', defaultDuty = true, offDutyPay = false, grades = { ['0'] = { name = 'Driver', payment = 50 } } },
+	tow = { label = 'Towing', defaultDuty = true, offDutyPay = false, grades = { ['0'] = { name = 'Driver', payment = 50 } } },
+	garbage = { label = 'Garbage', defaultDuty = true, offDutyPay = false, grades = { ['0'] = { name = 'Collector', payment = 50 } } },
+	vineyard = { label = 'Vineyard', defaultDuty = true, offDutyPay = false, grades = { ['0'] = { name = 'Picker', payment = 50 } } },
+	hotdog = { label = 'Hotdog', defaultDuty = true, offDutyPay = false, grades = { ['0'] = { name = 'Sales', payment = 50 } } },
+
+	police = {
+		label = 'Polis',
+		type = 'leo',
+		defaultDuty = true,
+		offDutyPay = false,
+		grades = {
+			['1'] = { name = 'Stajyer', payment = 5000 },
+			['2'] = { name = 'Memur', payment = 7500 },
+			['3'] = { name = 'Çavuş', payment = 10000 },
+			['4'] = { name = 'Şef Yardımcısı', payment = 15000 },
+			['5'] = { name = 'Şef', isboss = true, payment = 20000 },
+		},
+	},
+	ambulance = {
+		label = 'EMS',
+		type = 'ems',
+		defaultDuty = true,
+		offDutyPay = false,
+		grades = {
+			['0'] = { name = 'Recruit', payment = 50 },
+			['1'] = { name = 'Paramedic', payment = 75 },
+			['2'] = { name = 'Doctor', payment = 100 },
+			['3'] = { name = 'Surgeon', payment = 125 },
+			['4'] = { name = 'Chief', isboss = true, payment = 150 },
+		},
+	},
+	emlak1 = {
+		label = 'Emlakçı',
+		defaultDuty = true,
+		offDutyPay = false,
+		grades = {
+			['1'] = { name = 'Stajyer', payment = 50 },
+			['2'] = { name = 'Kadrolu Eleman', payment = 75 },
+			['3'] = { name = 'Müdür', payment = 100 },
+			['4'] = { name = 'Patron', payment = 125 },
+		},
+	},
+	emlak2 = {
+		label = 'Emlakçı',
+		defaultDuty = true,
+		offDutyPay = false,
+		grades = {
+			['1'] = { name = 'Stajyer', payment = 50 },
+			['2'] = { name = 'Kadrolu Eleman', payment = 75 },
+			['3'] = { name = 'Müdür', payment = 100 },
+			['4'] = { name = 'Patron', payment = 125 },
+		},
+	},
+	emlak3 = {
+		label = 'Emlakçı',
+		defaultDuty = true,
+		offDutyPay = false,
+		grades = {
+			['1'] = { name = 'Stajyer', payment = 50 },
+			['2'] = { name = 'Kadrolu Eleman', payment = 75 },
+			['3'] = { name = 'Müdür', payment = 100 },
+			['4'] = { name = 'Patron', payment = 125 },
+		},
+	},
+	emlak4 = {
+		label = 'Emlakçı',
+		defaultDuty = true,
+		offDutyPay = false,
+		grades = {
+			['1'] = { name = 'Stajyer', payment = 50 },
+			['2'] = { name = 'Kadrolu Eleman', payment = 75 },
+			['3'] = { name = 'Müdür', payment = 100 },
+			['4'] = { name = 'Patron', payment = 125 },
+		},
+	},
+	emlak5 = {
+		label = 'Emlakçı',
+		defaultDuty = true,
+		offDutyPay = false,
+		grades = {
+			['1'] = { name = 'Stajyer', payment = 50 },
+			['2'] = { name = 'Kadrolu Eleman', payment = 75 },
+			['3'] = { name = 'Müdür', payment = 100 },
+			['4'] = { name = 'Patron', payment = 125 },
+		},
+	},
+	emlak6 = {
+		label = 'Emlakçı',
+		defaultDuty = true,
+		offDutyPay = false,
+		grades = {
+			['1'] = { name = 'Stajyer', payment = 50 },
+			['2'] = { name = 'Kadrolu Eleman', payment = 75 },
+			['3'] = { name = 'Müdür', payment = 100 },
+			['4'] = { name = 'Patron', payment = 125 },
+		},
+	},
+	emlak7 = {
+		label = 'Emlakçı',
+		defaultDuty = true,
+		offDutyPay = false,
+		grades = {
+			['1'] = { name = 'Stajyer', payment = 50 },
+			['2'] = { name = 'Kadrolu Eleman', payment = 75 },
+			['3'] = { name = 'Müdür', payment = 100 },
+			['4'] = { name = 'Patron', payment = 125 },
+		},
+	},
+	taxi = {
+		label = 'Taxi',
+		defaultDuty = true,
+		offDutyPay = false,
+		grades = {
+			['0'] = { name = 'Sürücü', payment = 50 },
+			['1'] = { name = 'Sürücü', payment = 75 },
+			['2'] = { name = 'Kadrolu Sürücü', payment = 100 },
+			['3'] = { name = 'Durak Müdürü', payment = 125 },
+			['4'] = { name = 'Patron', isboss = true, payment = 150 },
+		},
+	},
+	mechanic = {
+		label = '9038 Bennys Mekanik',
+		type = 'mechanic',
+		defaultDuty = true,
+		offDutyPay = false,
+		grades = {
+			['0'] = { name = 'Çırak', payment = 50 },
+			['1'] = { name = 'Çalışan', payment = 75 },
+			['2'] = { name = 'Usta', payment = 100 },
+			['3'] = { name = 'Müdür', payment = 125 },
+			['4'] = { name = 'Patron', isboss = true, payment = 150 },
+		},
+	},
+	mechanic2 = {
+		label = '7204 LS Custom Mekanik',
+		type = 'mechanic',
+		defaultDuty = true,
+		offDutyPay = false,
+		grades = {
+			['0'] = { name = 'Çırak', payment = 50 },
+			['1'] = { name = 'Çalışan', payment = 75 },
+			['2'] = { name = 'Usta', payment = 100 },
+			['3'] = { name = 'Müdür', payment = 125 },
+			['4'] = { name = 'Patron', isboss = true, payment = 150 },
+		},
+	},
+	mechanic3 = {
+		label = '7282 Domestic Mekanik',
+		type = 'mechanic',
+		defaultDuty = true,
+		offDutyPay = false,
+		grades = {
+			['0'] = { name = 'Çırak', payment = 50 },
+			['1'] = { name = 'Çalışan', payment = 75 },
+			['2'] = { name = 'Usta', payment = 100 },
+			['3'] = { name = 'Müdür', payment = 125 },
+			['4'] = { name = 'Patron', isboss = true, payment = 150 },
+		},
+	},
+	mechanic4 = {
+		label = '8166 Galeri Mekanik',
+		type = 'mechanic',
+		defaultDuty = true,
+		offDutyPay = false,
+		grades = {
+			['0'] = { name = 'Çırak', payment = 50 },
+			['1'] = { name = 'Çalışan', payment = 75 },
+			['2'] = { name = 'Usta', payment = 100 },
+			['3'] = { name = 'Müdür', payment = 125 },
+			['4'] = { name = 'Patron', isboss = true, payment = 150 },
+		},
+	},
+	mechanic5 = {
+		label = '7173 Hayes Mekanik',
+		type = 'mechanic',
+		defaultDuty = true,
+		offDutyPay = false,
+		grades = {
+			['0'] = { name = 'Çırak', payment = 50 },
+			['1'] = { name = 'Çalışan', payment = 75 },
+			['2'] = { name = 'Usta', payment = 100 },
+			['3'] = { name = 'Müdür', payment = 125 },
+			['4'] = { name = 'Patron', isboss = true, payment = 150 },
+		},
+	},
+	mechanic6 = {
+		label = '7084 Eva Mekanik',
+		type = 'mechanic',
+		defaultDuty = true,
+		offDutyPay = false,
+		grades = {
+			['0'] = { name = 'Çırak', payment = 50 },
+			['1'] = { name = 'Çalışan', payment = 75 },
+			['2'] = { name = 'Usta', payment = 100 },
+			['3'] = { name = 'Müdür', payment = 125 },
+			['4'] = { name = 'Patron', isboss = true, payment = 150 },
+		},
+	},
+	gunshop1 = {
+		label = '9140 Silah Satıcısı',
+		type = 'mechanic',
+		defaultDuty = true,
+		offDutyPay = false,
+		grades = {
+			['0'] = { name = 'Çırak', payment = 50 },
+			['1'] = { name = 'Çalışan', payment = 75 },
+			['2'] = { name = 'Usta', payment = 100 },
+			['3'] = { name = 'Müdür', payment = 125 },
+			['4'] = { name = 'Patron', isboss = true, payment = 150 },
+		},
+	},
+	gunshop2 = {
+		label = '9275 Silah Satıcısı',
+		type = 'mechanic',
+		defaultDuty = true,
+		offDutyPay = false,
+		grades = {
+			['0'] = { name = 'Çırak', payment = 50 },
+			['1'] = { name = 'Çalışan', payment = 75 },
+			['2'] = { name = 'Usta', payment = 100 },
+			['3'] = { name = 'Müdür', payment = 125 },
+			['4'] = { name = 'Patron', isboss = true, payment = 150 },
+		},
+	},
+	gunshop3 = {
+		label = '3018 Silah Satıcısı',
+		type = 'mechanic',
+		defaultDuty = true,
+		offDutyPay = false,
+		grades = {
+			['0'] = { name = 'Çırak', payment = 50 },
+			['1'] = { name = 'Çalışan', payment = 75 },
+			['2'] = { name = 'Usta', payment = 100 },
+			['3'] = { name = 'Müdür', payment = 125 },
+			['4'] = { name = 'Patron', isboss = true, payment = 150 },
+		},
+	},
+	gunshop4 = {
+		label = '1034 Silah Satıcısı',
+		type = 'mechanic',
+		defaultDuty = true,
+		offDutyPay = false,
+		grades = {
+			['0'] = { name = 'Çırak', payment = 50 },
+			['1'] = { name = 'Çalışan', payment = 75 },
+			['2'] = { name = 'Usta', payment = 100 },
+			['3'] = { name = 'Müdür', payment = 125 },
+			['4'] = { name = 'Patron', isboss = true, payment = 150 },
+		},
+	},
+	gunshop5 = {
+		label = '7121 Silah Satıcısı',
+		type = 'mechanic',
+		defaultDuty = true,
+		offDutyPay = false,
+		grades = {
+			['0'] = { name = 'Çırak', payment = 50 },
+			['1'] = { name = 'Çalışan', payment = 75 },
+			['2'] = { name = 'Usta', payment = 100 },
+			['3'] = { name = 'Müdür', payment = 125 },
+			['4'] = { name = 'Patron', isboss = true, payment = 150 },
+		},
+	},
+	golbar = {
+		label = '1092 Göl Bar',
+		type = 'golbar',
+		defaultDuty = true,
+		offDutyPay = false,
+		grades = {
+			['0'] = { name = 'Temizlikçi', payment = 50 },
+			['1'] = { name = 'Garson', payment = 75 },
+			['2'] = { name = 'Müdür', payment = 100 },
+			['3'] = { name = 'CEO', payment = 125 },
+			['4'] = { name = 'Patron', isboss = true, payment = 150 },
+		},
+	},
+	vip = {
+		label = 'Eva Vip',
+		type = 'evavip',
+		defaultDuty = true,
+		offDutyPay = false,
+		grades = {
+			['1'] = { name = '1', payment = 800 },
+			['2'] = { name = '2', payment = 1000 },
+			['3'] = { name = '3', payment = 1250 },
+			['4'] = { name = '4', payment = 1500 },
+			['5'] = { name = '5', payment = 1750 },
+			['6'] = { name = '6', payment = 2500 },
+			['7'] = { name = 'Master', payment = 3000 },
+			['8'] = { name = 'Eva', payment = 5000 },
+			['9'] = { name = 'Elite', payment = 10000 },
+		},
+	},
+	unicorn = {
+		label = '9047 Unicorn',
+		type = 'unicorn',
+		defaultDuty = true,
+		offDutyPay = false,
+		grades = {
+			['1'] = { name = 'Temizlikçi', payment = 50 },
+			['2'] = { name = 'Garson', payment = 75 },
+			['3'] = { name = 'Dansçı', payment = 100 },
+			['4'] = { name = 'CEO', payment = 125 },
+			['5'] = { name = 'Patron', isboss = true, payment = 150 },
+		},
+	},
+
+	casino = {
+		label = 'Diamond Casino',
+		type = 'casino',
+		defaultDuty = true,
+		offDutyPay = false,
+		grades = {
+			['0'] = { name = 'Stajyer', payment = 50 },
+			['1'] = { name = 'Çalışan', payment = 75 },
+			['2'] = { name = 'Müdür', payment = 100 },
+			['3'] = { name = 'CEO', payment = 125 },
+			['4'] = { name = 'Patron', isboss = true, payment = 150 },
+		},
+	},
+
+	lostmc = {
+		label = 'LostMc',
+		type = 'lostmc',
+		defaultDuty = true,
+		offDutyPay = false,
+		grades = {
+			['1'] = { name = 'Secretary', payment = 50 },
+			['2'] = { name = 'Treasurer', payment = 75 },
+			['3'] = { name = 'Road Captain', payment = 100 },
+			['4'] = { name = 'SGT. at ARMS', payment = 125 },
+			['5'] = { name = 'V. President', isboss = true, payment = 150 },
+			['6'] = { name = 'President', isboss = true, payment = 150 },
+		},
+	},
+
+	kasap = {
+		label = 'Kasap',
+		type = 'kasap',
+		defaultDuty = true,
+		offDutyPay = false,
+		grades = {
+			['1'] = { name = 'Usta', payment = 50 },
+
+		},
+	},
+
+	farmer = {
+		label = 'Çiftçi',
+		type = 'farmer',
+		defaultDuty = true,
+		offDutyPay = false,
+		grades = {
+			['1'] = { name = 'Çalışan', payment = 50 },
+
+		},
+	},
+
+	oduncu = {
+		label = 'Oduncu',
+		type = 'oduncu',
+		defaultDuty = true,
+		offDutyPay = false,
+		grades = {
+			['1'] = { name = 'Çalışan', payment = 50 },
+
+		},
+	},
+
+	sarap = {
+		label = 'Şarap',
+		type = 'sarap',
+		defaultDuty = true,
+		offDutyPay = false,
+		grades = {
+			['1'] = { name = 'Üreticisi', payment = 50 },
+
+		},
+	},
+
+	balik = {
+		label = 'Balıkçı',
+		type = 'balik',
+		defaultDuty = true,
+		offDutyPay = false,
+		grades = {
+			['1'] = { name = 'Kaptan', payment = 50 },
+
+		},
+	},
+}

@@ -1,0 +1,21 @@
+{
+    "carhud": "easy",
+    "colors": {
+        "mic": "#D4D4D4",
+        "hunger": "#D4D4D4",
+        "thirst": "#D4D4D4",
+        "stress": "#D4D4D4",
+        "stamina": "#D4D4D4"
+    },
+    "language": {
+        "title": "Settings",
+        "title2": "Menu",
+        "header": "Here you can Set-UP your hud,feel free to use your settings whatever you like.",
+        
+        "new": "New",
+        "easy": "Easy",
+        "reset": "Reset your settings",
+        "bar_color": "Change the status bars in the best way you want",
+        "speedometer_type": "You can make the speedometer simple or detailed."
+    }
+}

@@ -1,0 +1,71 @@
+{
+	"Rules": [
+		{
+			"title": "Kural 1 ",
+			"rule": "EMYSHOP TEMEL GURURLA SUNAR."
+		},
+		{
+			"title": "Kural 2 ",
+			"rule": "Canın ne isterse yapabilirsin."
+		},
+		{
+			"title": "Kural 3 ",
+			"rule": "Bizi tercih ettiğiniz için teşekkürler."
+		}
+	],
+
+	"Gallery": ["", "", ""],
+
+	"Team": [
+		{
+			"img": "emyg.png",
+			"rank": "Developer",
+			"name": "emyG"
+		},
+		{
+			"img": "syntax.gif",
+			"rank": "Developer",
+			"name": "Syntax"
+		}
+	],
+
+	"Updates": [
+		{
+			"img": "",
+			"title": "Yeni Hapis Sistemi.",
+			"update": "Yeni hapishane sistemi ile eski scripte kıyasla daha fix bir deneyim sunuyor."
+		},
+		{
+			"img": "",
+			"title": "Araç bozulma sorunu düzeltildi.",
+			"update": "Araçların bozuk çıkma sıkıntısı çözüldü."
+		}
+	],
+
+	"Music": [
+		{
+			"name": "Can't Get You out Of My Head",
+			"author": "Glimmer of Blooms",
+			"path": "musics/son.mp3"
+		}
+	],
+
+	"Keys": {
+		"F1": {
+			"title": "Telefon",
+			"description": "Telefonu açmanızı sağlar"
+		},
+		"F2": {
+			"title": "Envanter",
+			"description": "Envanteri açmanızı sağlar"
+		},
+		"F3": {
+			"title": "Radialmenu",
+			"description": "Radialmenu açmanızı sağlar"
+		}
+	},
+
+	"Discord": "https://discord.gg/zKdzNFrAvU",
+	"Instagram": "https://www.discord.gg/emyshop",
+	"Youtube": "https://www.youtube.com"
+}
